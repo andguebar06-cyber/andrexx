@@ -1,0 +1,6 @@
+{
+  "name": "Nexo",
+  "description": "Buscador universal inteligente que combina búsqueda web en tiempo real, síntesis conversacional, noticias, imágenes y gestión de cuentas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
